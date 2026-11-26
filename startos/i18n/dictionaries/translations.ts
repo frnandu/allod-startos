@@ -52,6 +52,7 @@ export default {
     47: 'Abre Allod desde su interfaz web.',
     48: 'Enlace de configuración',
     49: 'Haz clic en un enlace. Allod elimina el secreto de la barra de direcciones inmediatamente.',
+    50: 'Ejecuta Abrir configuración para elegir quién es el propietario de este Allod',
   },
   de_DE: {
     0: 'Nostr-Public-Key',
@@ -104,6 +105,7 @@ export default {
     47: 'Öffne Allod über die Weboberfläche.',
     48: 'Einrichtungslink',
     49: 'Klicke auf einen Einrichtungslink. Allod entfernt das Geheimnis sofort aus der Adressleiste.',
+    50: 'Führe Einrichtung öffnen aus, um festzulegen, wem dieses Allod gehört',
   },
   pl_PL: {
     0: 'Klucz publiczny Nostr',
@@ -156,6 +158,7 @@ export default {
     47: 'Otwórz Allod przez interfejs webowy.',
     48: 'Link konfiguracji',
     49: 'Kliknij link konfiguracji. Allod natychmiast usuwa sekret z paska adresu.',
+    50: 'Uruchom Otwórz konfigurację, aby wybrać właściciela tego Allod',
   },
   fr_FR: {
     0: 'Clé publique Nostr',
@@ -208,5 +211,6 @@ export default {
     47: 'Ouvrez Allod depuis son interface Web.',
     48: 'Lien de configuration',
     49: "Cliquez sur un lien. Allod retire immédiatement le secret de la barre d'adresse.",
+    50: 'Lancez Ouvrir la configuration pour choisir le propriétaire de cet Allod',
   },
 } satisfies Record<string, LangDict>

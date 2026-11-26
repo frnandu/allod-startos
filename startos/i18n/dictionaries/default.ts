@@ -51,6 +51,7 @@ const dict = {
   'Open Allod from its Web UI interface.': 47,
   'Setup link': 48,
   'Click a setup link. Allod removes its secret from the address bar immediately.': 49,
+  'Run Open setup to choose who owns this Allod': 50,
 } as const
 
 /**

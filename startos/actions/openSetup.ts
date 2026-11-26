@@ -2,6 +2,7 @@ import { i18n } from '../i18n'
 import { sdk } from '../sdk'
 import { uiHostId } from '../interfaces'
 import { dirs, uiPort } from '../utils'
+import { markSetupCompleted } from '../setupState'
 
 type SetupLink = {
   type: 'single'
@@ -28,6 +29,7 @@ export const openSetup = sdk.Action.withoutInput(
     const info = await fetch(`http://127.0.0.1:${uiPort}/api/info`)
     const body = (await info.json()) as { setup_completed?: boolean }
     if (body.setup_completed) {
+      await markSetupCompleted(effects)
       return {
         version: '1',
         title: i18n('Setup complete'),

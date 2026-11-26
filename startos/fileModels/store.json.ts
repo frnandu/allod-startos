@@ -17,6 +17,8 @@ const shape = z.looseObject({
   // Testing only: the setup wizard may skip the recovery phrase check
   // (ALLOD_SKIP_BACKUP_CHECK, SPEC §3.1).
   skipBackupCheck: z.boolean().catch(false),
+  // Allod reported setup as complete (owner set); the "Open setup" task is cleared.
+  setupCompleted: z.boolean().catch(false),
 })
 
 export const storeJson = FileHelper.json(

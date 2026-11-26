@@ -101,6 +101,12 @@ through an action.
 
 ## Tasks
 
+Until an owner is set, an important **Open setup** task asks the StartOS admin to run the
+Open setup action. Only StartOS admins see its one-time setup links, so nobody else can
+become the owner. It is not critical, which would keep Allod stopped, since the action needs
+Allod running. The Allod API health check clears it once Allod reports setup as complete
+(`setupCompleted` in `startos-store.json`).
+
 After a restore, a critical **Confirm restore** task blocks startup until the user confirms
 that the original node is permanently stopped (upstream SPEC §2.3.7).
 

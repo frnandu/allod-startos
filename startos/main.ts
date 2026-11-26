@@ -3,6 +3,7 @@ import { manifest as bitcoinManifest } from 'bitcoin-core-startos/startos/manife
 import { storeJson } from './fileModels/store.json'
 import { i18n } from './i18n'
 import { sdk } from './sdk'
+import { markSetupCompleted } from './setupState'
 import {
   bitcoindMnt,
   bitcoindRpcAddress,
@@ -397,6 +398,11 @@ exec /usr/local/bin/bitcoind-entrypoint.sh`,
           try {
             const res = await fetch(`http://127.0.0.1:${uiPort}/api/health`)
             const body = (await res.json()) as { status?: string }
+            // Once an owner is set, drop the "Open setup" task.
+            const info = await fetch(`http://127.0.0.1:${uiPort}/api/info`)
+              .then((r) => r.json() as Promise<{ setup_completed?: boolean }>)
+              .catch(() => null)
+            if (info?.setup_completed) await markSetupCompleted(effects)
             if (body.status === 'ok') {
               return {
                 result: 'success',
