@@ -59,7 +59,7 @@ node's RPC passwords, and `skipBackupCheck` (testing only).
 
 ## Dependencies
 
-**Bitcoin Core** (`bitcoind`, optional; Core 28–31 or Knots). The chain source is picked
+**Bitcoin Core** (`bitcoind`, optional; Core 29–31 or Knots 29.3: ldk-node needs v29). The chain source is picked
 once, at the first start:
 
 - Bitcoin Core installed: Allod uses it (RPC cookie read from its volume, read-only; a new
