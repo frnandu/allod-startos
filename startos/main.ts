@@ -256,7 +256,7 @@ exec /usr/local/bin/bitcoind-entrypoint.sh`,
               return {
                 result: 'success',
                 message: i18n(
-                  'Standby: Allod offers to start it if Bitcoin Core goes away',
+                  'Standby: Allod offers to start it if Bitcoin goes away',
                 ),
               }
             }

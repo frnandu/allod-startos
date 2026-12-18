@@ -1,18 +1,18 @@
 import { IMPOSSIBLE, VersionInfo } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '0.7.2:1',
+  version: '0.8.0:1',
   releaseNotes: {
     en_US:
-      'Allod 0.7.2: two wallet safety fixes (hold invoices are credited only with what the node received; one outgoing payment per payment hash), channel bars sized by capacity on request, and Tor no longer stays running after its service script exits. Needs Bitcoin Core 29 or later.',
+      'Allod 0.8.0: Main balance excludes funds in opening channels and channel reserves; Lightning payments retry for up to 45 seconds. Adds a configurable Bitcoin Clock and clearer channel and liquidity order details. Needs Bitcoin 29 or later.',
     es_ES:
-      'Allod 0.7.2: dos correcciones de seguridad de la cartera (las facturas retenidas solo abonan lo que el nodo recibió; un solo pago saliente por hash de pago), barras de canales según su capacidad si se desea, y Tor ya no queda en ejecución tras salir su script. Requiere Bitcoin Core 29 o posterior.',
+      'Allod 0.8.0: el saldo de Main excluye los fondos de canales en apertura y las reservas; los pagos Lightning reintentan durante hasta 45 segundos. Añade un reloj de Bitcoin configurable y detalles más claros de canales y órdenes de liquidez. Requiere Bitcoin 29 o posterior.',
     de_DE:
-      'Allod 0.7.2: zwei Sicherheitskorrekturen der Wallet (Hold-Rechnungen werden nur mit dem gutgeschrieben, was der Node erhalten hat; eine ausgehende Zahlung pro Payment-Hash), Kanalbalken auf Wunsch nach Kapazität, und Tor läuft nach Ende seines Skripts nicht mehr weiter. Benötigt Bitcoin Core 29 oder neuer.',
+      'Allod 0.8.0: Der Main-Saldo schließt Mittel in sich öffnenden Kanälen und Kanalreserven aus; Lightning-Zahlungen versuchen bis zu 45 Sekunden lang andere Routen. Neu sind eine einstellbare Bitcoin-Uhr und klarere Details zu Kanälen und Liquiditätsaufträgen. Benötigt Bitcoin 29 oder neuer.',
     pl_PL:
-      'Allod 0.7.2: dwie poprawki bezpieczeństwa portfela (faktury wstrzymane księgują tylko to, co węzeł otrzymał; jedna płatność wychodząca na hash płatności), na życzenie paski kanałów według pojemności, a Tor nie działa już po zakończeniu swojego skryptu. Wymaga Bitcoin Core 29 lub nowszego.',
+      'Allod 0.8.0: saldo Main nie obejmuje środków w otwieranych kanałach ani rezerw kanałów; płatności Lightning próbują innych tras przez maksymalnie 45 sekund. Dodano konfigurowalny zegar Bitcoin oraz czytelniejsze szczegóły kanałów i zamówień płynności. Wymaga Bitcoin 29 lub nowszego.',
     fr_FR:
-      'Allod 0.7.2 : deux correctifs de sécurité du portefeuille (une facture retenue ne crédite que ce que le nœud a reçu ; un seul paiement sortant par hash de paiement), barres de canaux selon la capacité sur demande, et Tor ne reste plus actif après la fin de son script. Nécessite Bitcoin Core 29 ou plus récent.',
+      'Allod 0.8.0 : le solde de Main exclut les fonds des canaux en cours d’ouverture et les réserves ; les paiements Lightning essaient d’autres routes pendant 45 secondes au maximum. Ajout d’une horloge Bitcoin configurable et de détails plus clairs sur les canaux et les commandes de liquidité. Nécessite Bitcoin 29 ou plus récent.',
   },
   migrations: {
     up: async () => {},

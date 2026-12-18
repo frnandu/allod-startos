@@ -7,12 +7,12 @@
 
 ## What you get on StartOS
 
-A Lightning node (ldk-server) on top of your Bitcoin Core, a web UI to manage it, Nostr
+A Lightning node (ldk-server) on top of your Bitcoin node, a web UI to manage it, Nostr
 Wallet Connect for your apps, and isolated sub-wallets.
 
 ## Getting set up
 
-1. Bitcoin: if the Bitcoin Core service is installed when Allod first starts, Allod uses it.
+1. Bitcoin: if the Bitcoin service is installed when Allod first starts, Allod uses it.
    Otherwise Allod runs its own pruned Bitcoin node. The Lightning node starts after the
    Bitcoin sync finishes, which can take hours to days.
 2. Open the **Web UI** interface. StartOS authorizes first-run setup automatically; sign

@@ -37,7 +37,7 @@ const dict = {
   'Allod runs; the Lightning node is not answering yet': 33,
   'Allod API is not answering': 34,
   'Built-in Bitcoin node': 35,
-  'Standby: Allod offers to start it if Bitcoin Core goes away': 36,
+  'Standby: Allod offers to start it if Bitcoin goes away': 36,
   'The built-in Bitcoin node is running': 37,
   'The built-in Bitcoin node is starting': 38,
   'Require the recovery phrase check': 39,

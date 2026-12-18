@@ -10,15 +10,15 @@ export const short = {
 
 export const long = {
   en_US:
-    'Allod runs your own Lightning node (ldk-server) on top of Bitcoin Core and turns it into a wallet service: full Nostr Wallet Connect (NIP-47 and its extensions, BOLT12 included), isolated sub-wallets on a double-entry ledger, and a web UI. Sign in with a Nostr signer.',
+    'Allod runs your own Lightning node (ldk-server) on top of Bitcoin and turns it into a wallet service: full Nostr Wallet Connect (NIP-47 and its extensions, BOLT12 included), isolated sub-wallets on a double-entry ledger, and a web UI. Sign in with a Nostr signer.',
   es_ES:
-    'Allod ejecuta tu propio nodo Lightning (ldk-server) sobre Bitcoin Core y lo convierte en un servicio de billetera: Nostr Wallet Connect completo (NIP-47 y sus extensiones, incluido BOLT12), subbilleteras aisladas en un libro de doble entrada y una interfaz web. Inicia sesión con un firmante Nostr.',
+    'Allod ejecuta tu propio nodo Lightning (ldk-server) sobre Bitcoin y lo convierte en un servicio de billetera: Nostr Wallet Connect completo (NIP-47 y sus extensiones, incluido BOLT12), subbilleteras aisladas en un libro de doble entrada y una interfaz web. Inicia sesión con un firmante Nostr.',
   de_DE:
-    'Allod betreibt deinen eigenen Lightning-Knoten (ldk-server) auf Bitcoin Core und macht daraus einen Wallet-Dienst: vollständiges Nostr Wallet Connect (NIP-47 und seine Erweiterungen, inklusive BOLT12), isolierte Unter-Wallets auf einem doppelten Buchungssystem und eine Weboberfläche. Anmeldung mit einem Nostr-Signer.',
+    'Allod betreibt deinen eigenen Lightning-Knoten (ldk-server) auf Bitcoin und macht daraus einen Wallet-Dienst: vollständiges Nostr Wallet Connect (NIP-47 und seine Erweiterungen, inklusive BOLT12), isolierte Unter-Wallets auf einem doppelten Buchungssystem und eine Weboberfläche. Anmeldung mit einem Nostr-Signer.',
   pl_PL:
-    'Allod uruchamia własny węzeł Lightning (ldk-server) na Bitcoin Core i zamienia go w usługę portfela: pełne Nostr Wallet Connect (NIP-47 i jego rozszerzenia, w tym BOLT12), odizolowane subportfele w księdze podwójnego zapisu oraz interfejs webowy. Logowanie przez podpisującego Nostr.',
+    'Allod uruchamia własny węzeł Lightning (ldk-server) na Bitcoin i zamienia go w usługę portfela: pełne Nostr Wallet Connect (NIP-47 i jego rozszerzenia, w tym BOLT12), odizolowane subportfele w księdze podwójnego zapisu oraz interfejs webowy. Logowanie przez podpisującego Nostr.',
   fr_FR:
-    'Allod fait tourner votre propre nœud Lightning (ldk-server) sur Bitcoin Core et en fait un service de portefeuille : Nostr Wallet Connect complet (NIP-47 et ses extensions, BOLT12 inclus), sous-portefeuilles isolés sur un grand livre en partie double, et une interface web. Connexion avec un signataire Nostr.',
+    'Allod fait tourner votre propre nœud Lightning (ldk-server) sur Bitcoin et en fait un service de portefeuille : Nostr Wallet Connect complet (NIP-47 et ses extensions, BOLT12 inclus), sous-portefeuilles isolés sur un grand livre en partie double, et une interface web. Connexion avec un signataire Nostr.',
 }
 
 export const depBitcoindDescription = {

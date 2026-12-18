@@ -32,7 +32,7 @@ Four upstream images from the Allod release pipeline, one tag (`startos/images.t
 | `allod` | `docker.io/allodme/allod` | API, NWC service, web UI (port 8029) |
 | `ldk-server` | `docker.io/allodme/allod-ldk-server` | Lightning node (P2P 9735, gRPC 3536 on localhost only) |
 | `gossip` | `docker.io/allodme/allod-gossip` | Rapid Gossip Sync sidecar (port 8090, localhost only) |
-| `bitcoind` | `docker.io/allodme/allod-bitcoind` | Bundled pruned Bitcoin Core (RPC 8332, localhost only), or idle standby |
+| `bitcoind` | `docker.io/allodme/allod-bitcoind` | Bundled pruned Bitcoin node (RPC 8332, localhost only), or idle standby |
 
 All run their image entrypoint as uid 1000. They share the package's network namespace
 and reach each other on `localhost`. A `chown` oneshot fixes volume ownership on every start.
@@ -59,15 +59,15 @@ node's RPC passwords, and `skipBackupCheck` (testing only).
 
 ## Dependencies
 
-**Bitcoin Core** (`bitcoind`, optional; Core 29–31 or Knots 29.3: ldk-node needs v29). The chain source is picked
+**Bitcoin** (`bitcoind`, optional; Core 29–31 or Knots 29.3: ldk-node needs v29). The chain source is picked
 once, at the first start:
 
-- Bitcoin Core installed: Allod uses it (RPC cookie read from its volume, read-only; a new
-  cookie restarts Allod). The bundled bitcoind idles as a standby. If Bitcoin Core goes
+- Bitcoin installed: Allod uses it (RPC cookie read from its volume, read-only; a new
+  cookie restarts Allod). The bundled bitcoind idles as a standby. If Bitcoin goes
   away, Allod shows a banner after 3 minutes offering to start the built-in node.
 - Not installed: the bundled pruned bitcoind (`docker.io/allodme/allod-bitcoind`) runs.
 
-Installing or removing Bitcoin Core later does not switch the source; use Allod's
+Installing or removing Bitcoin later does not switch the source; use Allod's
 Settings → Bitcoin → Chain source.
 
 ## Network Access and Interfaces
@@ -79,12 +79,12 @@ Settings → Bitcoin → Chain source.
 
 ## Installation and First-Run Flow
 
-1. Optional: install and start Bitcoin Core first to use it instead of the bundled node.
+1. Optional: install and start Bitcoin first to use it instead of the bundled node.
 2. Install and start Allod, then open its **Web UI** interface. StartOS automatically
    authorizes first-run setup; sign in with a Nostr signer. If automatic handoff fails,
    run **Open setup** and click its LAN or Tor setup link.
 3. The setup wizard creates the node and its 12-word recovery phrase. ldk-server starts
-   after Bitcoin Core finishes its initial block download.
+   after Bitcoin finishes its initial block download.
 
 ## Actions
 
@@ -120,7 +120,7 @@ that the original node is permanently stopped (upstream SPEC §2.3.7).
 | Allod API | `/api/health` is `ok` (Allod and ldk-server answer) |
 | Built-in Bitcoin node | idle standby, starting, or running |
 
-With Bitcoin Core, its `sync-progress` check is listed as a dependency health check.
+With Bitcoin, its `sync-progress` check is listed as a dependency health check.
 
 ## Backups and Restore
 
@@ -130,7 +130,7 @@ continuous backup (Settings) for channel state.
 
 ## Limitations and Differences
 
-- Mainnet only (Bitcoin Core on StartOS is mainnet only).
+- Mainnet only (Bitcoin on StartOS is mainnet only).
 - Outbound Tor for ldk-server is not configured.
 
 ## Building and Publishing
